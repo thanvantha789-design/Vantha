@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Document</title>
+    <style>
+        @media only screen and (min-width: 268px) {
+
+            /* For desktop: */
+            .col-1 {
+                width: 8.33%;
+            }
+
+            .col-2 {
+                width: 16.66%;
+            }
+
+            .col-3 {
+                width: 25%;
+            }
+
+            .col-4 {
+                width: 33.33%;
+            }
+
+            .col-5 {
+                width: 41.66%;
+            }
+
+            .col-6 {
+                width: 50%;
+            }
+
+            .col-7 {
+                width: 58.33%;
+            }
+
+            .col-8 {
+                width: 66.66%;
+            }
+
+            .col-9 {
+                width: 75%;
+            }
+
+            .col-10 {
+                width: 83.33%;
+            }
+
+            .col-11 {
+                width: 91.66%;
+            }
+
+            .col-12 {
+                width: 100%;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .row::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+
+        [class*="col-"] {
+            float: left;
+            padding: 15px;
+        }
+
+        .pop h2 {
+            margin-bottom: auto;
+            text-align: center;
+            color: black;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            background-color: white;
+            color: rgb(237, 100, 178);
+            padding: 15px 30px;
+        }
+
+        .header img {
+            width: 80px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .menu {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .menu a {
+            color: rgb(237, 100, 178);
+            text-decoration: none;
+            transition: 0, 5s;
+        }
+
+        .menu a:hover {
+            color: rgb(244, 225, 225);
+            background-color: rgb(237, 100, 178);
+            padding: 10px;
+            border-radius: 8px;
+            transform: translateY(-5);
+            filter: drop-shadow(1px 1px 2px rgb(228, 98, 120));
+        }
+        .icon {
+            color: rgb(237, 100, 178);
+            display: flex;
+            align-items: center;
+            gap: 20px;
+
+        }
+
+        .col-6 img {
+            border-radius: 20px;
+        }
+        .list {
+            display: flex;
+            gap: 20px;
+            margin: 10px 50px;
+        }
+        .box {
+            text-align: center;
+            width: 150px;
+            border-radius: 10px;
+            background-color: pink;
+            padding: 15px;
+        }
+
+        .box img {
+            width: 100px;
+        }
+
+        .box h2 {
+            color: black;
+        }
+
+        .box p {
+            color: black;
+
+        }
+        .zin {
+            display: flex;
+            gap: 20px;
+            margin: 10px 50px;
+        }
+
+        .box {
+            text-align: center;
+            width: 150px;
+            border-radius: 10px;
+            background-color: pink;
+            padding: 15px;
+        }
+
+        .box img {
+            width: 100px;
+        }
+
+        .box h2 {
+            color: black;
+        }
+
+        .box p {
+            color: black;
+
+        }
+
+        .jpp img {
+            width: 600px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 70px;
+        }
+        .bb {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+
+        .box a {
+            color: rgb(237, 100, 178);
+            text-decoration: none;
+            transition: 0, 5s;
+        }
+
+        .bbb a:hover {
+            color: rgb(244, 225, 225);
+            background-color: rgb(237, 100, 178);
+            padding: 10px;
+            border-radius: 8px;
+            transform: translateY(-5);
+            filter: drop-shadow(1px 1px 2px rgb(228, 98, 120));
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <img src="logo.png" alt="">
+            <h3>Flower Knows</h3>
+        </div>
+        <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#Product">Product</a>
+            <a href="#Service">Service</a>
+            <a href="#Contact">Contact</a>
+            <a href="#About">About</a>
+        </div>
+        <div class="icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-solid fa-user"></i>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <div style=" padding:20px;">
+
+        <h1 style="color:#ec8dc3; text-align:center;">
+
+            Welcome To Product
+
+        </h1>
+
+    </div>
+
+    <br>
+
+    <div id="home"col-12 class="row"  >
+        <img src="mm.jpg" width="100%" alt="">
+
+    </div>
+
+    <br>
+    <br>
+    <div style=" padding:20px;">
+
+        <h1 style="color:#ec8dc3; text-align:center;">
+
+            Menu
+        </h1>
+
+    </div>
+
+    <br>
+
+    <div id="Product" class="row" style="background-color:white; color: rgb(183, 98, 140);">
+        <div class="col-3">
+            <h1>Welcome To <br>Flower Knows.</h1>
+            <br>
+            <br>
+            <p>Our products are carefully selected to provide high quality and a unique experience for you. From
+                eyeshadow to various skincare items, each product is attractive and helps boost your confidence every
+                day.</p>
+            <br>
+            <p>Discover the beauty of your dreams with Flower Knows and enjoy an unforgettable beauty experience!</p>
+            <br><br>
+
+        </div>
+
+        <div>
+            <div>
+                <div class="list">
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="perfume.png" alt="">
+                            <h2>Perfume</h2>
+                            <p>Silver Swan Ballet• The Smell and Vibe : Elegant, mature, and classy. 🩰<br>$20</p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+
+                        </div>
+                    </div>
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="perfume1.png" alt="">
+                            <h2>Perfume</h2>
+                            <p>• The Smell and Vibe : Cool, refreshing, and calm. .<br>$20 🌊 </p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+                        </div>
+                    </div>
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="peerfume2.png" alt="">
+                            <h2>Perfume</h2>
+                            <p>• The Smell and Vibe : Cozy, soft, and comforting. 👼<br>$20 </p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+
+                        </div>
+                    </div>
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="Untitled-1.png" alt="">
+                            <h2>Perfume</h2>
+                            <p>• The Smell and Vibe : sunny garden full of sweet fruits fresh blossoms.🐰<br>$20</p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+
+                        </div>
+                    </div>
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="perfume4.png" alt="">
+                            <h2>Product</h2>
+                            <p>•The Smell and Vibe:Sweet,fun,and delicious. Like a cute aesthetic café date🍓<br>$20</p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="list">
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="1.png" alt="">
+                            <h2> Eyeshadow </h2>
+                            <p>• Vibe: Antique Jewelry Box. The packaging looks like a heavily carved <br> $25</p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+
+                        </div>
+                    </div>
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="f2.png" alt="">
+                            <h2> Embossed Oval Blush</h2>
+                            <p>• Vibe: Vintage Hand Mirror Compact. Shaped like a classic vertical oval <br> $25</p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+
+                        </div>
+                    </div>
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="3.png" alt="">
+                            <h2> Cloud Lip Cream</h2>
+                            <p>• Vibe: Baroque Perfume Vial. This liquid lipstick is housed in an elegant <br> $25</p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+
+                        </div>
+                    </div>
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="f1.png" alt="">
+                            <h2> Smooth Hand Cream</h2>
+                            <p>• Vibe: Dainty Vanity Essential. A soft-squeeze tube covered in a subtle, faint</p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+
+                        </div>
+                    </div>
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="4.png" alt="">
+                            <h2>Satin Lipstick</h2>
+                            <p>• Vibe: Victorian Candlestick. A heavy, cylindrical lipstick tube covered <br> $25</p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+
+                        </div>
+
+                    </div>
+                    <div class="col-3" style="text-align: center;">
+                        <div class="box">
+                            <img src="f2.png" alt="">
+                            <h2>Embossed Oval Blush </h2>
+                            <p>• Vibe: Vintage Hand Mirror Compact. Shaped like a classic vertical oval <br> $25</p>
+                            <button style="background-color: #e80c89; width: 50%; border-radius: 20%;">Buy</button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div id="Service" class="row"
+                style="background-color: white; display: flex; align-items: center; color: rgb(228, 151, 216); ">
+                <div class="col-6">
+                    <img src="photo_2026-05-30_12-03-14.jpg" width="100%" alt="">
+
+                </div>
+                <div class="col-6" style="padding-left: 35px;">
+                    <h1>Flower Knows<br> Brand</h1>
+                    <br><br>
+                    <p>Flower Knows is a cosmetics brand originally from China. It was founded by a group of designers
+                        who aimed to create beauty products inspired by a “fairy tale” and romantic aesthetic style.</p>
+                    <br>
+                    <p>The brand became popular on social media because of its highly attractive and unique packaging
+                        design, which stands out from many other makeup brands. It combines art and cosmetics in its
+                        products, such as eyeshadow, blush, and lipstick</p>
+                </div>
+
+            </div>
+
+            <br>
+
+            <div style=" padding:20px;">
+
+                <h1 style="color:#ec8dc3; text-align:center;">
+
+                    Contact
+                </h1>
+
+            </div>
+
+            <br>
+
+            <div id="Contact" class="row"
+                style="background-color:white; display: flex; align-items: center; color: rgb(1, 1, 1); border-radius: 20px;  ;">
+                <div class="col-6" style="padding-left: 35px;">
+                    <div class="jpp">
+                        <img src="contact.jpg" alt="">
+                    </div>
+
+                </div>
+                <div class="col-3">
+                    <div class="zin">
+
+                    </div>
+                    <center>
+                        <h4>Using From</h4>
+                        <br><br>
+                        <form style="background-color: rgb(236, 158, 205); width:250px; border-radius:10px;">
+                            <h5>Sign Form</h5>
+                            <labe for="">Name:</label>
+                                <input type="text">
+                                <br><br>
+                                <label for="">E-mall:</label>
+                                <input type="text">
+                                <br><br>
+                                <label for="">Phone:</label>
+                                <input type="text">
+                                <br><br>
+                                <label for="">Password</label>
+                                <input type="text">
+                                <br><br>
+                                <label for="">Gender</label>
+                                <input type="radio" name="sex"> Male
+                                <input type="radio" name="sex"> Female
+                                <br><br>
+                                <label for="">Date of Birt:</label>
+                                <input type="date">
+                                <br><br>
+                                <label for="">Where you from?</label>
+                                <select>
+                                    <option value="1">Phnom Penh</option>
+                                    <option value="2">Banteay Meanchey</option>
+                                    <option value="3">Battambang</option>
+                                    <option value="4">Kampong Cham</option>
+                                    <option value="5">Kampong Chhnang</option>
+                                    <option value="6">Kampong Speu</option>
+                                    <option value="7">Kampong Thom</option>
+                                    <option value="8">Kampot</option>
+                                    <option value="9">Kandal</option>
+                                    <option value="10">Kep</option>
+                                    <option value="11">Koh Kong</option>
+                                    <option value="12">Kratie</option>
+                                    <option value="13">Mondulkiri</option>
+                                    <option value="14">Oddar Meanchey</option>
+                                    <option value="15">Pailin</option>
+                                    <option value="16">Preah Sihanouk</option>
+                                    <option value="17">Preah Vihear</option>
+                                    <option value="18">Prey Veng</option>
+                                    <option value="19">Pursat</option>
+                                    <option value="20">Ratanakiri</option>
+                                    <option value="21">Siem Reap</option>
+                                    <option value="22">Stung Treng</option>
+                                    <option value="23">Svay Rieng</option>
+                                    <option value="24">Takeo</option>
+                                    <option value="25">Tboung Khmum</option>
+                                </select>
+                                <br>
+                                <label for="">Picture</label>
+                                <input type="file">
+                                <br><br>
+                                <input type="checkbox">Do you agree?
+                                <br><br>
+                                <input type="submit">
+                        </form>
+                    </center>
+                </div>
+
+            </div>
+
+            <br>
+            <br>
+            <br>
+            <br><br><br>
+
+            <div style=" padding:20px;">
+
+                <h1 style="color:#ec8dc3; text-align:center;">
+
+                    Our Team
+
+                </h1>
+
+            </div>
+
+            <br>
+
+            <div id="About" class="bb">
+                <div class="col-3" style="text-align: center;">
+                    <div class="box">
+                        <img src="pi1.jpg" alt="">
+                        <h2> Name</h2>
+                        <p>Song Kimmouy</p>
+
+                    </div>
+                </div>
+                <div class="col-3" style="text-align: center;">
+                    <div class="box">
+                        <img src="pi3.jpg" alt="">
+                        <h2> Name</h2>
+                        <p>Thoeurn Kimloy</p>
+
+                    </div>
+                </div>
+                <div class="col-3" style="text-align: center;">
+                    <div class="box">
+                        <img src="p.jpg" alt="">
+                        <h2> Name</h2>
+                        <p>Mao Lika</p>
+
+                    </div>
+                </div>
+                <div class="col-3" style="text-align: center;">
+                    <div class="box">
+                        <img src="p0.jpg" alt="">
+                        <h2> Name</h2>
+                        <p>Thann Vantha</p>
+
+                    </div>
+                </div>
+                <div class="col-3" style="text-align: center;">
+                    <div class="box">
+                        <img src="pi2.jpg" alt="">
+                        <h2> Name</h2>
+                        <p>Sey Phallypich</p>
+
+                    </div>
+
+                </div>
+                <div class="col-3" style="text-align: center;">
+                    <div class="box">
+                        <img src="123.jpg" alt="">
+                        <h2>Name</h2>
+                        <p>Pet Vatana</p>
+
+                    </div>
+                </div>
+
+
+
+
+            </div>
+
+        </div>
+        <br><br>
+        <br>
+          <div style=" padding:20px;">
+
+                <h1 style="color:#ec8dc3; text-align:center;">
+
+                   Thank You💕
+                </h1>
+
+            </div>
+</body>
+
+</html>
